@@ -1,0 +1,10 @@
+# 런타임 생성물 (커밋 제외)
+backups/
+state.json
+run.log
+__pycache__/
+*.pyc
+
+# 개인 경로·계정 정보 포함 → 커밋 제외 (각자 .example 복사해서 사용)
+config.json
+run.bat

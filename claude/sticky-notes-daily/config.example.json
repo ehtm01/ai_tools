@@ -1,0 +1,11 @@
+{
+  "_comment": "이 파일을 config.json 으로 복사해서 쓰세요. db_path/parent_id 를 비워두면 자동 감지됩니다. 자동 감지가 안 되는 환경이면 db_path 에 plum.sqlite 절대경로를 직접 적으세요.",
+  "db_path": "",
+  "parent_id": "",
+  "theme": "Yellow",
+  "strike_token": "\\strike",
+  "todo_marker_key": "할 일",
+  "dday_marker_key": "D-DAY",
+  "dday_header": "── D-DAY ──",
+  "todo_header": "── 할 일 ──"
+}

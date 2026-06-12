@@ -1,0 +1,19 @@
+# OS / 편집기
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 도구(에이전트) 런타임 상태 — 프로젝트와 무관
+.omc/
+**/.omc/
+
+# 런타임/개인 데이터 (하위 도구 공통)
+**/state.json
+**/run.log
+**/backups/
+**/__pycache__/
+*.pyc
+
+# 개인 설정 (각자 .example 를 복사해서 사용)
+**/config.json
+**/run.bat
